@@ -669,6 +669,10 @@ The following screenshots document the development environment, compilation acti
 
 <img width="1920" height="1080" alt="Screenshot 2026-12-08 174721" src="https://github.com/user-attachments/assets/f7af2bd0-6299-4194-88b0-ae9081ec5657" />
 
+### **Developing divide and environment**
+
+<img width="907" height="612" alt="Screenshot 2027-01-01 183727" src="https://github.com/user-attachments/assets/500ab8bf-febf-4a5f-927e-6196d7e0c2db" />
+
 ### **Software Layers and Hardware Organization**
 
 <img width="1920" height="1080" alt="Screenshot 2026-12-08 173734" src="https://github.com/user-attachments/assets/61ce4951-1387-4fa5-8080-2244172885d2" />
