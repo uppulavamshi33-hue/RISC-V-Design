@@ -20,7 +20,7 @@ By the end of these exercises, I explored the following concepts:
 
 ---
 
-# **Module 1 – Introduction to RISC-V Architecture **
+# Module 1 – Introduction to RISC-V Architecture 
 
 ## **2. Understanding Instruction Set Architecture**
 
